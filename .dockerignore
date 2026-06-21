@@ -1,0 +1,10 @@
+node_modules
+.git
+.gitignore
+*.md
+planning
+.env
+.env.local
+.env.example
+*.log
+.DS_Store
